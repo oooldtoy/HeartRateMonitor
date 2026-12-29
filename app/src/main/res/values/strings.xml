@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">心率测量</string>
+    <string name="title_heart_rate">心率测量 (SCG)</string>
+    <string name="subtitle_guide">将手机紧贴左侧前胸，保持平躺或静坐</string>
+    <string name="bpm_placeholder">--</string>
+    <string name="bpm_unit">次/分钟</string>
+    <string name="btn_start">开始测量</string>
+    <string name="btn_stop">停止测量</string>
+    <string name="disclaimer">测量结果仅供参考，不作为医疗诊断依据。</string>
+    <string name="hc_auto_sync_label">自动同步到谷歌健康</string>
+    <string name="hc_mode_auto">当前模式：自动同步（测量完成后自动写入）</string>
+    <string name="hc_mode_manual">当前模式：手动同步（测量后点击下方按钮写入）</string>
+    <string name="btn_sync_health">同步到谷歌健康</string>
+    <string name="btn_synced_health">已同步到谷歌健康</string>
+    <string name="hc_rationale_title">健康数据权限说明</string>
+    <string name="hc_rationale_message">本应用需要“写入心率”权限，用于将您测得的心率数据保存到 Google Health Connect，以便在健康应用中查看历史记录。</string>
+</resources>

@@ -1,0 +1,20 @@
+# Gradle and Android build outputs
+.gradle/
+**/build/
+
+# Machine-specific Android/Gradle configuration
+local.properties
+
+# Android Studio / IntelliJ files
+.idea/
+*.iml
+
+# Native build intermediates
+.cxx/
+.externalNativeBuild/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
